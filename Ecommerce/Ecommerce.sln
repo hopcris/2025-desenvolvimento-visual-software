@@ -10,13 +10,13 @@ Global
 		Debug|Any CPU = Debug|Any CPU
 		Release|Any CPU = Release|Any CPU
 	EndGlobalSection
-	GlobalSection(SolutionProperties) = preSolution
-		HideSolutionNode = FALSE
-	EndGlobalSection
 	GlobalSection(ProjectConfigurationPlatforms) = postSolution
 		{7D4418D8-B5F8-4663-8FEC-B54E0DF1211D}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
 		{7D4418D8-B5F8-4663-8FEC-B54E0DF1211D}.Debug|Any CPU.Build.0 = Debug|Any CPU
 		{7D4418D8-B5F8-4663-8FEC-B54E0DF1211D}.Release|Any CPU.ActiveCfg = Release|Any CPU
 		{7D4418D8-B5F8-4663-8FEC-B54E0DF1211D}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
 	EndGlobalSection
 EndGlobal
