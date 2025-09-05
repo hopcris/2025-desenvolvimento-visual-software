@@ -24,12 +24,8 @@ app.MapGet("/api/produtos/listar", () =>
     return produtos;
 });
 
-app.MapPost("/api/produto/cadastrar", () =>
+app.MapPost("/api/produto/cadastrar", (Product produto) =>
 {
-    Product produto = new Product();
-    produto.Nome = "Mouse";
-    produto.Quantidade = 18;
-    produto.Preco = 100.25;
     produtos.Add(produto);
 });
 
